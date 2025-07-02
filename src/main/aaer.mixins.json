@@ -2,6 +2,16 @@
   "minVersion": "0.8",
   "package": "dev.worldgen.aaer.mixin",
   "mixins": [
-    "enchantment.FrostedIceBlockMixin"
+    "armor.TurtleMixin",
+
+    "enchantment.anvil.AnvilMenuMixin",
+    "enchantment.grindstone.GrindstoneMenuMixin",
+
+    "enchantment.EnchantmentMixin",
+    "enchantment.FrostedIceBlockMixin",
+    "enchantment.LivingEntityMixin"
+  ],
+  "client": [
+    "enchantment.anvil.AnvilScreenMixin"
   ]
 }

@@ -38,12 +38,14 @@ cloche {
 
     singleTarget {
         fabric {
-            loaderVersion = "0.16.13"
+            loaderVersion = "0.16.14"
             minecraftVersion = "1.21.7"
             mixins.from(file("src/main/aaer.mixins.json"))
 
             dependencies {
                 fabricApi("0.128.1")
+                annotationProcessor("io.github.llamalad7:mixinextras-common:0.5.0-rc.1")
+                compileOnly("io.github.llamalad7:mixinextras-fabric:0.5.0-rc.1")
                 modRuntimeOnly("maven.modrinth:lithostitched:1.4.10-fabric-1.21.6")
             }
 

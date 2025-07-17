@@ -13,6 +13,7 @@ Channeling
 Density
 
 Depth Strider
+- Elder Guardians
 
 Efficiency
 
@@ -43,6 +44,7 @@ Luck of the Sea
 Lure
 
 Mending
+- Ancient City
 
 Multishot
 
@@ -73,6 +75,7 @@ Soul Speed
 Sweeping Edge
 
 Swift Sneak
+- Ancient City
 
 Thorns
 

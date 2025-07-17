@@ -8,7 +8,8 @@ import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.enchantment.Enchantment;
 
 public interface AAERTags {
-    TagKey<Enchantment> ON_ANCIENT_CITY_BOOKS = of(Registries.ENCHANTMENT, "on_ancient_city_books");
+    TagKey<Enchantment> TREASURE = of(Registries.ENCHANTMENT, "treasure");
+    TagKey<Enchantment> REMOVED = of(Registries.ENCHANTMENT, "removed");
 
     private static <T> TagKey<T> of(ResourceKey<Registry<T>> registry, String name) {
         return TagKey.create(registry, AAER.id(name));

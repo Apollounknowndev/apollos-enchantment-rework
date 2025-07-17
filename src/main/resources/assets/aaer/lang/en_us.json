@@ -1,4 +1,10 @@
 {
-  "aaer.anvil_cost": "Cost: %s level(s)",
-  "attribute.aaer.vertical_fluid_movement_speed": "Vertical Fluid Movement Speed"
+  "aaer.anvil_cost": "Cost: %s levels",
+
+  "advancements.aaer.spear_fishing.title": "Spear Fishing",
+  "advancements.aaer.spear_fishing.description": "Kill two fish with one Trident throw",
+
+  "attribute.aaer.vertical_fluid_movement_speed": "Vertical Fluid Movement Speed",
+  "attribute.aaer.fire_opacity": "Fire Opacity",
+  "enchantment.aaer.fire_guard": "Fire Guard"
 }

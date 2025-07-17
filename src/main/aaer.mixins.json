@@ -2,16 +2,26 @@
   "minVersion": "0.8",
   "package": "dev.worldgen.aaer.mixin",
   "mixins": [
+    "armor.ArmorMaterialMixin",
     "armor.TurtleMixin",
 
     "enchantment.anvil.AnvilMenuMixin",
+    "enchantment.book.ItemEnchantmentsAccessor",
+    "enchantment.book.ItemStackMixin",
     "enchantment.grindstone.GrindstoneMenuMixin",
+    "enchantment.removals.CreativeModeTabsMixin",
+    "enchantment.removals.HolderLookupMixin",
 
+    "enchantment.AbstractArrowAccessor",
     "enchantment.EnchantmentMixin",
+    "enchantment.FarmBlockMixin",
     "enchantment.FrostedIceBlockMixin",
-    "enchantment.LivingEntityMixin"
+    "enchantment.LivingEntityMixin",
+    "enchantment.ThrownTridentMixin"
   ],
   "client": [
-    "enchantment.anvil.AnvilScreenMixin"
+    "enchantment.anvil.AnvilScreenMixin",
+    "enchantment.book.ClientTooltipComponentMixin",
+    "enchantment.ScreenEffectRendererMixin"
   ]
 }

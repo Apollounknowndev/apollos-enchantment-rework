@@ -1,0 +1,12 @@
+{
+  "animation": {
+    "frametime": 40,
+    "frames": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "height": 8
+  }
+}

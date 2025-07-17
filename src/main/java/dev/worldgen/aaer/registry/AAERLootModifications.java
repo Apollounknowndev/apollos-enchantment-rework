@@ -11,7 +11,7 @@ import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.LootTable;
 import net.minecraft.world.level.storage.loot.entries.NestedLootTable;
 
-public interface AAERLootTables {
+public interface AAERLootModifications {
     ResourceKey<LootTable> ELDER_GUARDIAN = key("addon/elder_guardian");
     ResourceKey<LootTable> ANCIENT_CITY = key("addon/ancient_city");
 

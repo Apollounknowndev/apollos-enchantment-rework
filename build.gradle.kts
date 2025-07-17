@@ -1,6 +1,6 @@
 plugins {
     kotlin("jvm") version "2.1.0"
-    id("earth.terrarium.cloche") version "0.10.16"
+    id("earth.terrarium.cloche") version "0.11.6"
     id("me.modmuss50.mod-publish-plugin") version "0.8.4"
 }
 

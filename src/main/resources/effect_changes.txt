@@ -1,4 +1,6 @@
 Aqua Affinity
+- Scales per level, max level is faster mining in water
+- Contains respiration
 
 Bane of Arthropods
 
@@ -14,14 +16,20 @@ Density
 
 Depth Strider ⭐
 - Applies to leggings
+- Increased vertical fluid movement speed
 
 Efficiency
 
 Feather Falling
+- Prevents crop trampling
 
 Fire Aspect
 
 Fire Protection
+- Renamed to Fire Guard
+- Only applies to chestplates
+- Increased fire protection / burning time reduction
+- Lowers fire opacity
 
 Flame
 
@@ -31,6 +39,7 @@ Frost Walker ⭐
 - Frosted ice while jumping
 
 Impaling
+- Deals more damage when thrown
 
 Infinity
 
@@ -45,6 +54,7 @@ Luck of the Sea
 Lure
 
 Mending
+- Effectiveness halved
 
 Multishot
 
@@ -74,7 +84,7 @@ Soul Speed
 
 Sweeping Edge
 
-Swift Sneak
+Swift Sneak ⭐
 
 Thorns
 

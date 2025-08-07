@@ -42,8 +42,7 @@
     {
       "function": "minecraft:set_components",
       "components": {
-        "aaer:marker": {},
-        "minecraft:rarity": "rare"
+        "aaer:marker": {}
       }
     },
     {

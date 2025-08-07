@@ -7,6 +7,9 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.util.ExtraCodecs;
 import net.minecraft.util.Unit;
+import net.minecraft.world.item.enchantment.ConditionalEffect;
+import net.minecraft.world.item.enchantment.effects.EnchantmentValueEffect;
+import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
 
 import java.util.List;
 import java.util.function.UnaryOperator;
@@ -19,7 +22,22 @@ public interface AAERComponents {
 
     // Enchantment effect
     DataComponentType<Unit> PREVENTS_CROP_TRAMPLING = enchantment("prevents_crop_trampling", UNIT_BUILDER);
-    DataComponentType<ResourceLocation> STORED_ICON = enchantment("stored_icon", builder -> builder.persistent(ResourceLocation.CODEC));
+
+    DataComponentType<List<ConditionalEffect<EnchantmentValueEffect>>> BLOCKING_DISABLED_SECONDS = enchantment("blocking_disabled_seconds", builder ->
+        builder.persistent(ConditionalEffect.codec(EnchantmentValueEffect.CODEC, LootContextParamSets.ENCHANTED_ENTITY).listOf())
+    );
+
+    DataComponentType<List<ConditionalEffect<EnchantmentValueEffect>>> PROJECTILE_UNCERTAINTY = enchantment("projectile_uncertainty", builder ->
+        builder.persistent(ConditionalEffect.codec(EnchantmentValueEffect.CODEC, LootContextParamSets.ENCHANTED_ENTITY).listOf())
+    );
+
+    DataComponentType<List<ConditionalEffect<EnchantmentValueEffect>>> KNOCKBACK = enchantment("knockback", builder ->
+        builder.persistent(ConditionalEffect.codec(EnchantmentValueEffect.CODEC, LootContextParamSets.ENCHANTED_DAMAGE).listOf())
+    );
+
+    DataComponentType<List<ResourceLocation>> STORED_ICONS = enchantment("stored_icons", builder ->
+        builder.persistent(ExtraCodecs.compactListCodec(ResourceLocation.CODEC))
+    );
 
     static void init() {
 

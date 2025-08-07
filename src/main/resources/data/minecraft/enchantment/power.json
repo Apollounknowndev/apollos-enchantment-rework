@@ -1,17 +1,40 @@
 {
   "anvil_cost": 1,
   "description": {
-    "translate": "enchantment.minecraft.power"
+    "translate": "enchantment.aaer.bolt"
   },
   "effects": {
+    "aaer:stored_icons": [
+      "aaer:bow",
+      "aaer:crossbow"
+    ],
+    "aaer:projectile_uncertainty": [
+      {
+        "effect": {
+          "type": "minecraft:multiply",
+          "factor": {
+            "type": "minecraft:linear",
+            "base": 0.75,
+            "per_level_above_first": -0.25
+          }
+        },
+        "requirements": {
+          "condition": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "type": "#minecraft:arrows"
+          }
+        }
+      }
+    ],
     "minecraft:damage": [
       {
         "effect": {
           "type": "minecraft:add",
           "value": {
             "type": "minecraft:linear",
-            "base": 1.0,
-            "per_level_above_first": 0.5
+            "base": 0.4,
+            "per_level_above_first": 0.4
           }
         },
         "requirements": {
@@ -28,7 +51,7 @@
     "base": 16,
     "per_level_above_first": 10
   },
-  "max_level": 5,
+  "max_level": 3,
   "min_cost": {
     "base": 1,
     "per_level_above_first": 10
@@ -36,6 +59,6 @@
   "slots": [
     "mainhand"
   ],
-  "supported_items": "#minecraft:enchantable/bow",
+  "supported_items": "#aaer:enchantable/ranged_weapon",
   "weight": 10
 }

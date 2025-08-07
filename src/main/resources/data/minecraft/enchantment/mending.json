@@ -4,6 +4,7 @@
     "translate": "enchantment.minecraft.mending"
   },
   "effects": {
+    "aaer:stored_icons": "aaer:book",
     "minecraft:repair_with_xp": []
   },
   "exclusive_set": "#aaer:treasure",

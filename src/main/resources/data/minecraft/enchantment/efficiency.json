@@ -4,11 +4,23 @@
     "translate": "enchantment.minecraft.efficiency"
   },
   "effects": {
+    "aaer:stored_icons": [
+      "aaer:pickaxe",
+      "aaer:axe",
+      "aaer:shovel",
+      "aaer:hoe",
+      "aaer:shears"
+    ],
     "minecraft:attributes": [
       {
         "amount": {
-          "type": "minecraft:levels_squared",
-          "added": 1.0
+          "type": "minecraft:lookup",
+          "values": [
+            1,
+            10,
+            26
+          ],
+          "fallback": 30
         },
         "attribute": "minecraft:mining_efficiency",
         "id": "minecraft:enchantment.efficiency",
@@ -20,7 +32,7 @@
     "base": 51,
     "per_level_above_first": 10
   },
-  "max_level": 5,
+  "max_level": 3,
   "min_cost": {
     "base": 1,
     "per_level_above_first": 10

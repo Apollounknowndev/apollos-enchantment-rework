@@ -3,21 +3,30 @@
   "package": "dev.worldgen.aaer.mixin",
   "mixins": [
     "armor.ArmorMaterialMixin",
+    "armor.AbstractHorseMixin",
     "armor.TurtleMixin",
 
     "enchantment.anvil.AnvilMenuMixin",
     "enchantment.book.ItemEnchantmentsAccessor",
     "enchantment.book.ItemStackMixin",
+    "enchantment.book.MinecraftAccessor",
     "enchantment.grindstone.GrindstoneMenuMixin",
     "enchantment.removals.CreativeModeTabsMixin",
     "enchantment.removals.HolderLookupMixin",
 
-    "enchantment.AbstractArrowAccessor",
+    "enchantment.AbstractArrowMixin",
+    "enchantment.ApplyBonusCountMixin",
+    "enchantment.BonusLevelTableConditionMixin",
+    "enchantment.EnchantmentAccessor",
     "enchantment.EnchantmentMixin",
     "enchantment.FarmBlockMixin",
     "enchantment.FrostedIceBlockMixin",
     "enchantment.LivingEntityMixin",
-    "enchantment.ThrownTridentMixin"
+    "enchantment.PlayerMixin",
+    "enchantment.ProjectileMixin",
+    "enchantment.ServerExplosionMixin",
+    "enchantment.ThrownTridentMixin",
+    "enchantment.TridentItemMixin"
   ],
   "client": [
     "enchantment.anvil.AnvilScreenMixin",

@@ -4,6 +4,7 @@
     "translate": "enchantment.minecraft.vanishing_curse"
   },
   "effects": {
+    "aaer:stored_icons": "aaer:book",
     "minecraft:prevent_equipment_drop": {}
   },
   "max_cost": {

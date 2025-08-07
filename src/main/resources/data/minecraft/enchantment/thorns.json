@@ -4,6 +4,7 @@
     "translate": "enchantment.minecraft.thorns"
   },
   "effects": {
+    "aaer:stored_icons": "aaer:chestplate",
     "minecraft:post_attack": [
       {
         "affected": "attacker",
@@ -11,29 +12,49 @@
           "type": "minecraft:all_of",
           "effects": [
             {
+              "type": "minecraft:apply_mob_effect",
+              "to_apply": "minecraft:poison",
+              "min_duration": 1,
+              "max_duration": 1,
+              "min_amplifier": 2,
+              "max_amplifier": 2
+            },
+            {
               "type": "minecraft:damage_entity",
               "damage_type": "minecraft:thorns",
-              "max_damage": 5.0,
-              "min_damage": 1.0
+              "min_damage": 1,
+              "max_damage": {
+                "type": "minecraft:linear",
+                "base": 1,
+                "per_level_above_first": 1
+              }
             },
             {
               "type": "minecraft:change_item_damage",
-              "amount": 2.0
+              "amount": 1
             }
           ]
         },
         "enchanted": "victim",
-        "requirements": {
-          "chance": {
-            "type": "minecraft:enchantment_level",
-            "amount": {
-              "type": "minecraft:linear",
-              "base": 0.15,
-              "per_level_above_first": 0.15
+        "requirements": [
+          {
+            "condition": "minecraft:damage_source_properties",
+            "predicate": {
+              "is_direct": true
             }
           },
-          "condition": "minecraft:random_chance"
-        }
+          {
+            "chance": {
+              "type": "minecraft:enchantment_level",
+              "amount": {
+                "type": "minecraft:linear",
+                "base": 0.15,
+                "per_level_above_first": 0.15
+              }
+            },
+            "condition": "minecraft:random_chance"
+          }
+        ]
       }
     ]
   },
@@ -46,10 +67,9 @@
     "base": 10,
     "per_level_above_first": 20
   },
-  "primary_items": "#minecraft:enchantable/chest_armor",
   "slots": [
-    "any"
+    "chest"
   ],
-  "supported_items": "#minecraft:enchantable/armor",
+  "supported_items": "#minecraft:enchantable/chest_armor",
   "weight": 1
 }

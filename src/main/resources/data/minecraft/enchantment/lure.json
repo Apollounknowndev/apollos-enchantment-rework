@@ -4,6 +4,7 @@
     "translate": "enchantment.minecraft.lure"
   },
   "effects": {
+    "aaer:stored_icons": "aaer:fishing_rod",
     "minecraft:fishing_time_reduction": [
       {
         "effect": {

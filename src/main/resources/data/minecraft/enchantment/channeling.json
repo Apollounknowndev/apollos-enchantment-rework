@@ -4,6 +4,7 @@
     "translate": "enchantment.minecraft.channeling"
   },
   "effects": {
+    "aaer:stored_icons": "aaer:trident",
     "minecraft:hit_block": [
       {
         "effect": {
@@ -15,9 +16,9 @@
             },
             {
               "type": "minecraft:play_sound",
-              "pitch": 1.0,
+              "pitch": 1,
               "sound": "minecraft:item.trident.thunder",
-              "volume": 5.0
+              "volume": 5
             }
           ]
         },
@@ -26,7 +27,7 @@
           "terms": [
             {
               "condition": "minecraft:weather_check",
-              "thundering": true
+              "raining": true
             },
             {
               "condition": "minecraft:entity_properties",
@@ -61,9 +62,15 @@
             },
             {
               "type": "minecraft:play_sound",
-              "pitch": 1.0,
+              "pitch": 1,
               "sound": "minecraft:item.trident.thunder",
-              "volume": 5.0
+              "volume": 5
+            },
+            {
+              "type": "minecraft:damage_entity",
+              "damage_type": "minecraft:lightning_bolt",
+              "min_damage": 5,
+              "max_damage": 5
             }
           ]
         },
@@ -73,7 +80,7 @@
           "terms": [
             {
               "condition": "minecraft:weather_check",
-              "thundering": true
+              "raining": true
             },
             {
               "condition": "minecraft:entity_properties",

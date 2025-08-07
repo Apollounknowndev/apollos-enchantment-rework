@@ -4,6 +4,7 @@
     "translate": "enchantment.minecraft.aqua_affinity"
   },
   "effects": {
+    "aaer:stored_icons": "aaer:helmet",
     "minecraft:attributes": [
       {
         "amount": {

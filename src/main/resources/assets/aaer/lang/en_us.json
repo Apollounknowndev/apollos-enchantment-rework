@@ -6,5 +6,10 @@
 
   "attribute.aaer.vertical_fluid_movement_speed": "Vertical Fluid Movement Speed",
   "attribute.aaer.fire_opacity": "Fire Opacity",
-  "enchantment.aaer.fire_guard": "Fire Guard"
+
+  "enchantment.aaer.bolt": "Bolt",
+  "enchantment.aaer.exterminator": "Exterminator",
+  "enchantment.aaer.fire_guard": "Fire Guard",
+  "enchantment.aaer.projectile_plating": "Projectile Plating",
+  "enchantment.aaer.reaper": "Reaper"
 }

@@ -1,6 +1,7 @@
 package dev.worldgen.aaer.mixin.enchantment;
 
 import com.llamalad7.mixinextras.injector.ModifyReturnValue;
+import dev.worldgen.aaer.registry.AAERTags;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.Holder;
 import net.minecraft.network.chat.*;
@@ -13,7 +14,7 @@ import org.spongepowered.asm.mixin.injection.At;
 public class EnchantmentMixin {
     @ModifyReturnValue(method = "getFullname", at = @At("RETURN"))
     private static Component goldTreasureName(Component text, Holder<Enchantment> enchantment, int level) {
-        if (enchantment.is(EnchantmentTags.TREASURE) && !enchantment.is(EnchantmentTags.CURSE)) {
+        if (enchantment.is(AAERTags.TREASURE)) {
             return ((MutableComponent) text).withStyle(ChatFormatting.GOLD);
         }
         return text;

@@ -4,14 +4,20 @@
     "translate": "enchantment.minecraft.protection"
   },
   "effects": {
+    "aaer:stored_icons": [
+      "aaer:helmet",
+      "aaer:chestplate",
+      "aaer:leggings",
+      "aaer:boots"
+    ],
     "minecraft:damage_protection": [
       {
         "effect": {
           "type": "minecraft:add",
           "value": {
             "type": "minecraft:linear",
-            "base": 1.0,
-            "per_level_above_first": 1.0
+            "base": 1.5,
+            "per_level_above_first": 0.5
           }
         },
         "requirements": {
@@ -28,12 +34,11 @@
       }
     ]
   },
-  "exclusive_set": "#minecraft:exclusive_set/armor",
   "max_cost": {
     "base": 12,
     "per_level_above_first": 11
   },
-  "max_level": 4,
+  "max_level": 3,
   "min_cost": {
     "base": 1,
     "per_level_above_first": 11

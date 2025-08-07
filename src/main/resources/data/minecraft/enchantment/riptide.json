@@ -4,6 +4,7 @@
     "translate": "enchantment.minecraft.riptide"
   },
   "effects": {
+    "aaer:stored_icons": "aaer:trident",
     "minecraft:trident_sound": [
       "minecraft:item.trident.riptide_1",
       "minecraft:item.trident.riptide_2",
@@ -18,7 +19,6 @@
       }
     }
   },
-  "exclusive_set": "#minecraft:exclusive_set/riptide",
   "max_cost": {
     "base": 50,
     "per_level_above_first": 0

@@ -4,14 +4,20 @@
     "translate": "enchantment.minecraft.knockback"
   },
   "effects": {
+    "aaer:stored_icons": [
+      "aaer:sword",
+      "aaer:axe",
+      "aaer:trident",
+      "aaer:mace"
+    ],
     "minecraft:knockback": [
       {
         "effect": {
           "type": "minecraft:add",
           "value": {
             "type": "minecraft:linear",
-            "base": 1.0,
-            "per_level_above_first": 1.0
+            "base": 0.75,
+            "per_level_above_first": 0.75
           }
         }
       }
@@ -21,7 +27,7 @@
     "base": 55,
     "per_level_above_first": 20
   },
-  "max_level": 2,
+  "max_level": 3,
   "min_cost": {
     "base": 5,
     "per_level_above_first": 20
@@ -29,6 +35,6 @@
   "slots": [
     "mainhand"
   ],
-  "supported_items": "#minecraft:enchantable/sword",
+  "supported_items": "#aaer:enchantable/melee_weapon",
   "weight": 5
 }

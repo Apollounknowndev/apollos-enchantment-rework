@@ -4,6 +4,7 @@
     "translate": "enchantment.minecraft.impaling"
   },
   "effects": {
+    "aaer:stored_icons": "aaer:trident",
     "minecraft:damage": [
       {
         "effect": {
@@ -24,12 +25,11 @@
       }
     ]
   },
-  "exclusive_set": "#minecraft:exclusive_set/damage",
   "max_cost": {
     "base": 21,
     "per_level_above_first": 8
   },
-  "max_level": 5,
+  "max_level": 3,
   "min_cost": {
     "base": 1,
     "per_level_above_first": 8

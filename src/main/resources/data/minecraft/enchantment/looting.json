@@ -4,6 +4,12 @@
     "translate": "enchantment.minecraft.looting"
   },
   "effects": {
+    "aaer:stored_icons": [
+      "aaer:sword",
+      "aaer:axe",
+      "aaer:trident",
+      "aaer:mace"
+    ],
     "minecraft:equipment_drops": [
       {
         "effect": {
@@ -37,6 +43,6 @@
   "slots": [
     "mainhand"
   ],
-  "supported_items": "#minecraft:enchantable/sword",
+  "supported_items": "#aaer:enchantable/melee_weapon",
   "weight": 2
 }

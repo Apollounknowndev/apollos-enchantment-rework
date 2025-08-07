@@ -4,6 +4,12 @@
     "translate": "enchantment.minecraft.binding_curse"
   },
   "effects": {
+    "aaer:stored_icons": [
+      "aaer:helmet",
+      "aaer:chestplate",
+      "aaer:leggings",
+      "aaer:boots"
+    ],
     "minecraft:prevent_armor_change": {}
   },
   "max_cost": {

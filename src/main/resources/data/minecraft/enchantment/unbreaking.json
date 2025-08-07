@@ -4,6 +4,7 @@
     "translate": "enchantment.minecraft.unbreaking"
   },
   "effects": {
+    "aaer:stored_icons": "aaer:book",
     "minecraft:item_damage": [
       {
         "effect": {

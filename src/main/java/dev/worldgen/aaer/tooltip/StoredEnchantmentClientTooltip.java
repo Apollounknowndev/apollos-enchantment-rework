@@ -2,6 +2,7 @@ package dev.worldgen.aaer.tooltip;
 
 import dev.worldgen.aaer.AAER;
 import dev.worldgen.aaer.mixin.enchantment.book.ItemEnchantmentsAccessor;
+import dev.worldgen.aaer.mixin.enchantment.book.MinecraftAccessor;
 import dev.worldgen.aaer.registry.AAERComponents;
 import dev.worldgen.aaer.registry.AAERTags;
 import it.unimi.dsi.fastutil.objects.Object2IntMap;
@@ -60,10 +61,8 @@ public class StoredEnchantmentClientTooltip implements ClientTooltipComponent {
 
     @Override
     public void renderImage(Font font, int x, int y, int $$3, int $$4, GuiGraphics guiGraphics) {
-        forEachEnchantment((entry, i) -> {
-            Data data = this.data.get(entry.getKey());
-            guiGraphics.blitSprite(RenderPipelines.GUI_TEXTURED, data.icon, x, y + i * 10, 9, 8, data.color);
-        });
+        long tickCount = ((MinecraftAccessor)Minecraft.getInstance()).getClientTickCount();
+        forEachEnchantment((entry, i) -> this.data.get(entry.getKey()).render(guiGraphics, x, y, i, tickCount));
     }
 
     private static List<Map.Entry<Holder<Enchantment>, Integer>> sort(Object2IntMap<Holder<Enchantment>> entries) {
@@ -98,16 +97,21 @@ public class StoredEnchantmentClientTooltip implements ClientTooltipComponent {
     }
 
     private static final class Data {
-        final ResourceLocation icon;
+        final List<ResourceLocation> icon;
+        final boolean single;
+        final int iconCount;
         final int color;
 
         private Data(Holder<Enchantment> enchantment) {
             DataComponentMap effects = enchantment.value().effects();
-            if (effects.has(AAERComponents.STORED_ICON)) {
-                this.icon = effects.get(AAERComponents.STORED_ICON);
+            if (!effects.getOrDefault(AAERComponents.STORED_ICONS, List.of()).isEmpty()) {
+                this.icon = effects.get(AAERComponents.STORED_ICONS);
             } else {
-                this.icon = AAER.id("unknown");
+                this.icon = List.of(AAER.id("unknown"));
             }
+
+            this.single = this.icon.size() == 1;
+            this.iconCount = this.icon.size();
 
             if (enchantment.is(AAERTags.TREASURE)) {
                 this.color = ARGB.color(255, 170, 0);
@@ -116,6 +120,22 @@ public class StoredEnchantmentClientTooltip implements ClientTooltipComponent {
             } else {
                 this.color = ARGB.color(170, 170, 170);
             }
+        }
+
+        public void render(GuiGraphics guiGraphics, int x, int y, int index, long tickCount) {
+            int modulo = (int) (tickCount % 30);
+            int iconIndex = (int) (tickCount / 30);
+            if (!this.single && modulo < 3) {
+                float nextVisibility = (modulo + 1) * 0.25f;
+                blit(guiGraphics, this.icon.get(iconIndex % iconCount), x, y, index, ARGB.color(nextVisibility, this.color));
+                blit(guiGraphics, this.icon.get((iconIndex - 1) % iconCount), x, y, index, ARGB.color(1f - nextVisibility, this.color));
+            } else {
+                blit(guiGraphics, this.icon.get(iconIndex % iconCount), x, y, index, ARGB.color(1f, this.color));
+            }
+        }
+
+        public void blit(GuiGraphics guiGraphics, ResourceLocation sprite, int x, int y, int index, int color) {
+            guiGraphics.blitSprite(RenderPipelines.GUI_TEXTURED, sprite, x, y + index * 10, 9, 8, color);
         }
     }
 }

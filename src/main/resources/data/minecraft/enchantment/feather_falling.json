@@ -4,14 +4,15 @@
     "translate": "enchantment.minecraft.feather_falling"
   },
   "effects": {
+    "aaer:stored_icons": "aaer:boots",
     "minecraft:damage_protection": [
       {
         "effect": {
           "type": "minecraft:add",
           "value": {
             "type": "minecraft:linear",
-            "base": 3,
-            "per_level_above_first": 3
+            "base": 2,
+            "per_level_above_first": 2
           }
         },
         "requirements": {
@@ -37,7 +38,7 @@
     "base": 11,
     "per_level_above_first": 6
   },
-  "max_level": 4,
+  "max_level": 3,
   "min_cost": {
     "base": 5,
     "per_level_above_first": 6

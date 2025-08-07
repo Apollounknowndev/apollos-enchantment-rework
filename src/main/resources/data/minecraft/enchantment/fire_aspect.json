@@ -4,6 +4,11 @@
     "translate": "enchantment.minecraft.fire_aspect"
   },
   "effects": {
+    "aaer:stored_icons": [
+      "aaer:sword",
+      "aaer:axe",
+      "aaer:mace"
+    ],
     "minecraft:post_attack": [
       {
         "affected": "victim",
@@ -11,8 +16,8 @@
           "type": "minecraft:ignite",
           "duration": {
             "type": "minecraft:linear",
-            "base": 4.0,
-            "per_level_above_first": 4.0
+            "base": 3.0,
+            "per_level_above_first": 3.0
           }
         },
         "enchanted": "attacker",
@@ -29,15 +34,14 @@
     "base": 60,
     "per_level_above_first": 20
   },
-  "max_level": 2,
+  "max_level": 3,
   "min_cost": {
     "base": 10,
     "per_level_above_first": 20
   },
-  "primary_items": "#minecraft:enchantable/sword",
   "slots": [
     "mainhand"
   ],
-  "supported_items": "#minecraft:enchantable/fire_aspect",
+  "supported_items": "#minecraft:enchantable/weapon",
   "weight": 2
 }

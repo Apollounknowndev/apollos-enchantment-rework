@@ -1,9 +1,6 @@
 package dev.worldgen.aaer;
 
-import dev.worldgen.aaer.registry.AAERAttributes;
-import dev.worldgen.aaer.registry.AAERComponents;
-import dev.worldgen.aaer.registry.AAERItemModifications;
-import dev.worldgen.aaer.registry.AAERLootModifications;
+import dev.worldgen.aaer.registry.*;
 import net.fabricmc.api.ModInitializer;
 import net.minecraft.resources.ResourceLocation;
 import org.slf4j.Logger;
@@ -17,6 +14,8 @@ public class AAER implements ModInitializer {
     public void onInitialize() {
         AAERAttributes.init();
         AAERComponents.init();
+        AAEREnchantmentEntityEffects.init();
+        AAERPredicates.init();
 
         AAERItemModifications.init();
         AAERLootModifications.init();

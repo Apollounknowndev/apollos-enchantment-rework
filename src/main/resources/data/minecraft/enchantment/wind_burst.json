@@ -4,6 +4,7 @@
     "translate": "enchantment.minecraft.wind_burst"
   },
   "effects": {
+    "aaer:stored_icons": "aaer:mace",
     "minecraft:post_attack": [
       {
         "affected": "attacker",

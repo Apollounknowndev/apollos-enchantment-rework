@@ -4,14 +4,15 @@
     "translate": "enchantment.minecraft.punch"
   },
   "effects": {
+    "aaer:stored_icons": "aaer:bow",
     "minecraft:knockback": [
       {
         "effect": {
           "type": "minecraft:add",
           "value": {
             "type": "minecraft:linear",
-            "base": 1.0,
-            "per_level_above_first": 1.0
+            "base": 0.75,
+            "per_level_above_first": 0.75
           }
         },
         "requirements": {
@@ -28,7 +29,7 @@
     "base": 37,
     "per_level_above_first": 20
   },
-  "max_level": 2,
+  "max_level": 3,
   "min_cost": {
     "base": 12,
     "per_level_above_first": 20

@@ -4,6 +4,7 @@
     "translate": "enchantment.minecraft.frost_walker"
   },
   "effects": {
+    "aaer:stored_icons": "aaer:boots",
     "minecraft:damage_immunity": [
       {
         "effect": {},
@@ -218,7 +219,7 @@
     "per_level_above_first": 10
   },
   "slots": [
-    "feet"
+    "armor"
   ],
   "supported_items": "#minecraft:enchantable/foot_armor",
   "weight": 2

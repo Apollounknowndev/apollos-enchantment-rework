@@ -3,7 +3,6 @@ package dev.worldgen.aaer.mixin.armor;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import dev.worldgen.aaer.AAER;
-import dev.worldgen.aaer.registry.AAERAttributes;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.EquipmentSlotGroup;

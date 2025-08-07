@@ -4,6 +4,7 @@
     "translate": "enchantment.minecraft.soul_speed"
   },
   "effects": {
+    "aaer:stored_icons": "aaer:boots",
     "minecraft:location_changed": [
       {
         "effect": {
@@ -11,11 +12,7 @@
           "effects": [
             {
               "type": "minecraft:attribute",
-              "amount": {
-                "type": "minecraft:linear",
-                "base": 0.0405,
-                "per_level_above_first": 0.0105
-              },
+              "amount": 0.06,
               "attribute": "minecraft:movement_speed",
               "id": "minecraft:enchantment.soul_speed",
               "operation": "add_value"
@@ -24,6 +21,13 @@
               "type": "minecraft:attribute",
               "amount": 1.0,
               "attribute": "minecraft:movement_efficiency",
+              "id": "minecraft:enchantment.soul_speed",
+              "operation": "add_value"
+            },
+            {
+              "type": "minecraft:attribute",
+              "amount": 0.5,
+              "attribute": "minecraft:step_height",
               "id": "minecraft:enchantment.soul_speed",
               "operation": "add_value"
             }
@@ -237,11 +241,12 @@
       }
     ]
   },
+  "exclusive_set": "#aaer:treasure",
   "max_cost": {
     "base": 25,
     "per_level_above_first": 10
   },
-  "max_level": 3,
+  "max_level": 1,
   "min_cost": {
     "base": 10,
     "per_level_above_first": 10

@@ -4,25 +4,28 @@
     "translate": "enchantment.minecraft.breach"
   },
   "effects": {
-    "minecraft:armor_effectiveness": [
+    "aaer:stored_icons": [
+      "aaer:axe",
+      "aaer:mace"
+    ],
+    "aaer:blocking_disabled_seconds": [
       {
         "effect": {
           "type": "minecraft:add",
           "value": {
             "type": "minecraft:linear",
-            "base": -0.15,
-            "per_level_above_first": -0.15
+            "base": 1,
+            "per_level_above_first": 1
           }
         }
       }
     ]
   },
-  "exclusive_set": "#minecraft:exclusive_set/damage",
   "max_cost": {
     "base": 65,
     "per_level_above_first": 9
   },
-  "max_level": 4,
+  "max_level": 3,
   "min_cost": {
     "base": 15,
     "per_level_above_first": 9
@@ -30,6 +33,6 @@
   "slots": [
     "mainhand"
   ],
-  "supported_items": "#minecraft:enchantable/mace",
+  "supported_items": "#aaer:enchantable/breach",
   "weight": 2
 }

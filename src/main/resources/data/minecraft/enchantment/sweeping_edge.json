@@ -4,6 +4,7 @@
     "translate": "enchantment.minecraft.sweeping_edge"
   },
   "effects": {
+    "aaer:stored_icons": "aaer:sword",
     "minecraft:attributes": [
       {
         "amount": {

@@ -25,13 +25,5 @@
       "rolls": 1
     }
   ],
-  "functions": [
-    {
-      "function": "minecraft:set_components",
-      "components": {
-        "minecraft:rarity": "rare"
-      }
-    }
-  ],
   "random_sequence": "aaer:addon/elder_guardian"
 }

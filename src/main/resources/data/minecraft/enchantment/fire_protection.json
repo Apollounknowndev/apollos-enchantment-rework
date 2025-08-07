@@ -4,6 +4,7 @@
     "translate": "enchantment.aaer.fire_guard"
   },
   "effects": {
+    "aaer:stored_icons": "aaer:chestplate",
     "minecraft:attributes": [
       {
         "amount": {
@@ -32,8 +33,8 @@
           "type": "minecraft:add",
           "value": {
             "type": "minecraft:linear",
-            "base": 4,
-            "per_level_above_first": 4
+            "base": 3,
+            "per_level_above_first": 3
           }
         },
         "requirements": {
@@ -69,7 +70,7 @@
     "per_level_above_first": 8
   },
   "slots": [
-    "chest"
+    "armor"
   ],
   "supported_items": "#minecraft:enchantable/chest_armor",
   "weight": 5

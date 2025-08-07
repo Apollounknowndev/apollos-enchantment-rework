@@ -4,6 +4,12 @@
     "translate": "enchantment.minecraft.blast_protection"
   },
   "effects": {
+    "aaer:stored_icons": [
+      "aaer:helmet",
+      "aaer:chestplate",
+      "aaer:leggings",
+      "aaer:boots"
+    ],
     "minecraft:attributes": [
       {
         "amount": {
@@ -22,8 +28,8 @@
           "type": "minecraft:add",
           "value": {
             "type": "minecraft:linear",
-            "base": 2.0,
-            "per_level_above_first": 2.0
+            "base": 3.0,
+            "per_level_above_first": 3.0
           }
         },
         "requirements": {
@@ -44,12 +50,11 @@
       }
     ]
   },
-  "exclusive_set": "#minecraft:exclusive_set/armor",
   "max_cost": {
     "base": 13,
     "per_level_above_first": 8
   },
-  "max_level": 4,
+  "max_level": 3,
   "min_cost": {
     "base": 5,
     "per_level_above_first": 8

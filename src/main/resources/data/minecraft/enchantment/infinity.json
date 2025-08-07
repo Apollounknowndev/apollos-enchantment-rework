@@ -4,27 +4,36 @@
     "translate": "enchantment.minecraft.infinity"
   },
   "effects": {
+    "aaer:stored_icons": [
+      "aaer:bow",
+      "aaer:crossbow"
+    ],
     "minecraft:ammo_use": [
       {
         "effect": {
-          "type": "minecraft:set",
-          "value": 0.0
-        },
-        "requirements": {
-          "condition": "minecraft:match_tool",
-          "predicate": {
-            "items": "minecraft:arrow"
+          "type": "minecraft:remove_binomial",
+          "chance": {
+            "type": "minecraft:fraction",
+            "numerator": {
+              "type": "minecraft:linear",
+              "base": 1.0,
+              "per_level_above_first": 1.0
+            },
+            "denominator": {
+              "type": "minecraft:linear",
+              "base": 2.0,
+              "per_level_above_first": 1.0
+            }
           }
         }
       }
     ]
   },
-  "exclusive_set": "#minecraft:exclusive_set/bow",
   "max_cost": {
     "base": 50,
     "per_level_above_first": 0
   },
-  "max_level": 1,
+  "max_level": 3,
   "min_cost": {
     "base": 20,
     "per_level_above_first": 0
@@ -32,6 +41,6 @@
   "slots": [
     "mainhand"
   ],
-  "supported_items": "#minecraft:enchantable/bow",
+  "supported_items": "#aaer:enchantable/ranged_weapon",
   "weight": 1
 }

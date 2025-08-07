@@ -4,6 +4,7 @@
     "translate": "enchantment.minecraft.luck_of_the_sea"
   },
   "effects": {
+    "aaer:stored_icons": "aaer:fishing_rod",
     "minecraft:fishing_luck_bonus": [
       {
         "effect": {

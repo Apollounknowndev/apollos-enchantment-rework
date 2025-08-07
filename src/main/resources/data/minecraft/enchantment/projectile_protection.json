@@ -1,17 +1,66 @@
 {
   "anvil_cost": 2,
   "description": {
-    "translate": "enchantment.minecraft.projectile_protection"
+    "translate": "enchantment.aaer.projectile_plating"
   },
   "effects": {
+    "aaer:stored_icons": [
+      "aaer:helmet",
+      "aaer:chestplate",
+      "aaer:leggings",
+      "aaer:boots"
+    ],
+    "aaer:knockback": [
+      {
+        "effect": {
+          "type": "minecraft:add",
+          "value": {
+            "type": "minecraft:linear",
+            "base": -0.05,
+            "per_level_above_first": -0.05
+          }
+        },
+        "requirements": {
+          "condition": "minecraft:any_of",
+          "terms": [
+            {
+              "condition": "minecraft:damage_source_properties",
+              "predicate": {
+                "tags": [
+                  {
+                    "expected": true,
+                    "id": "minecraft:is_projectile"
+                  },
+                  {
+                    "expected": false,
+                    "id": "minecraft:bypasses_invulnerability"
+                  }
+                ]
+              }
+            },
+            {
+              "condition": "minecraft:entity_properties",
+              "entity": "direct_attacker",
+              "predicate": {
+                "type": [
+                  "minecraft:fireball",
+                  "minecraft:small_fireball",
+                  "minecraft:dragon_fireball"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
     "minecraft:damage_protection": [
       {
         "effect": {
           "type": "minecraft:add",
           "value": {
             "type": "minecraft:linear",
-            "base": 2.0,
-            "per_level_above_first": 2.0
+            "base": 2,
+            "per_level_above_first": 2
           }
         },
         "requirements": {
@@ -32,12 +81,11 @@
       }
     ]
   },
-  "exclusive_set": "#minecraft:exclusive_set/armor",
   "max_cost": {
     "base": 9,
     "per_level_above_first": 6
   },
-  "max_level": 4,
+  "max_level": 3,
   "min_cost": {
     "base": 3,
     "per_level_above_first": 6

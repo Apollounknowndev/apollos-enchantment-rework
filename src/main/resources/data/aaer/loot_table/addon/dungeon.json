@@ -1,0 +1,57 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "aaer:book_weak"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 2,
+          "functions": [
+            {
+              "function": "aaer:enchant",
+              "rolls": {
+                "type": "minecraft:biased_to_bottom",
+                "min_inclusive": 1,
+                "max_inclusive": 3
+              },
+              "levels": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 1,
+                "max_inclusive": 3
+              },
+              "options": [
+                {
+                  "weight": 1,
+                  "data": [
+                    "minecraft:fire_protection",
+                    "minecraft:smite",
+                    "minecraft:bane_of_arthropods"
+                  ]
+                }
+              ]
+            }
+          ],
+          "name": "minecraft:enchanted_book"
+        }
+      ]
+    }
+  ],
+  "functions": [
+    {
+      "function": "minecraft:set_components",
+      "components": {
+        "aaer:marker": {}
+      }
+    }
+  ],
+  "random_sequence": "aaer:addon/dungeon"
+}

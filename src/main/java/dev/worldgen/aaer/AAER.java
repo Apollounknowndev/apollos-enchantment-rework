@@ -12,9 +12,11 @@ public class AAER implements ModInitializer {
 
     @Override
     public void onInitialize() {
+        AAERAttachments.init();
         AAERAttributes.init();
         AAERComponents.init();
         AAEREnchantmentEntityEffects.init();
+        AAERItemModifiers.init();
         AAERPredicates.init();
 
         AAERItemModifications.init();

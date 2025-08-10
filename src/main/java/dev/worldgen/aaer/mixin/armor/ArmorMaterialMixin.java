@@ -1,35 +1,44 @@
 package dev.worldgen.aaer.mixin.armor;
 
-import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
-import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
-import dev.worldgen.aaer.AAER;
+import net.minecraft.core.Holder;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.entity.EquipmentSlotGroup;
-import net.minecraft.world.item.component.ItemAttributeModifiers;
+import net.minecraft.sounds.SoundEvent;
+import net.minecraft.tags.TagKey;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.item.equipment.ArmorMaterial;
 import net.minecraft.world.item.equipment.ArmorType;
 import net.minecraft.world.item.equipment.EquipmentAsset;
-import org.spongepowered.asm.mixin.Final;
-import org.spongepowered.asm.mixin.Mixin;
-import org.spongepowered.asm.mixin.Shadow;
+import net.minecraft.world.item.equipment.EquipmentAssets;
+import org.spongepowered.asm.mixin.*;
 import org.spongepowered.asm.mixin.injection.At;
+import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+
+import java.util.Map;
 
 @Mixin(ArmorMaterial.class)
 public class ArmorMaterialMixin {
-    @Shadow @Final private ResourceKey<EquipmentAsset> assetId;
+    @Unique
+    private final Map<ResourceKey<EquipmentAsset>, Float> ARMOR_TOUGHNESSES = Map.of(
+        EquipmentAssets.LEATHER, 0.25f,
+        EquipmentAssets.GOLD, 0.25f,
+        EquipmentAssets.CHAINMAIL, 0.5f,
+        EquipmentAssets.TURTLE_SCUTE, 1.5f,
+        EquipmentAssets.IRON, 0.5f,
+        EquipmentAssets.DIAMOND, 1f,
+        EquipmentAssets.NETHERITE, 2f
+    );
 
-    @WrapOperation(
-        method = "createAttributes",
-        at = @At(
-            value = "INVOKE",
-            target = "Lnet/minecraft/world/item/component/ItemAttributeModifiers$Builder;build()Lnet/minecraft/world/item/component/ItemAttributeModifiers;"
-        )
+    @Shadow @Final @Mutable
+    private float toughness;
+
+    @Inject(
+        method = "<init>",
+        at = @At("TAIL")
     )
-    private ItemAttributeModifiers modifyAttributes(ItemAttributeModifiers.Builder builder, Operation<ItemAttributeModifiers> operation, ArmorType armorType) {
-        EquipmentSlotGroup slotGroup = EquipmentSlotGroup.bySlot(armorType.getSlot());
-        ResourceLocation id = AAER.id("armor." + armorType.getName());
-
-        return operation.call(builder);
+    private void modifyArmorToughness(int durability, Map<ArmorType, Integer> defense, int enchantmentValue, Holder<SoundEvent> equipSound, float toughness, float knockbackResistance, TagKey<Item> repairIngredient, ResourceKey<EquipmentAsset> assetId, CallbackInfo ci) {
+        if (ARMOR_TOUGHNESSES.containsKey(assetId)) {
+            this.toughness = ARMOR_TOUGHNESSES.get(assetId);
+        }
     }
 }

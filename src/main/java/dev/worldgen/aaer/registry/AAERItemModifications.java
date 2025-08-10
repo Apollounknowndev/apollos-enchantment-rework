@@ -21,6 +21,12 @@ public interface AAERItemModifications {
             context.modify(IRON_HORSE_ARMOR, builder ->  maxDamage(builder, 48));
             context.modify(DIAMOND_HORSE_ARMOR, builder ->  maxDamage(builder, 96));
 
+            context.modify(GOLDEN_SWORD, builder ->  maxDamage(builder, 120));
+            context.modify(GOLDEN_PICKAXE, builder ->  maxDamage(builder, 120));
+            context.modify(GOLDEN_AXE, builder ->  maxDamage(builder, 120));
+            context.modify(GOLDEN_SHOVEL, builder ->  maxDamage(builder, 120));
+            context.modify(GOLDEN_HOE, builder ->  maxDamage(builder, 120));
+
             context.modify(MACE, builder -> builder.set(DataComponents.WEAPON, new Weapon(2, 1.5f)));
             context.modify(item -> item instanceof AxeItem, (builder, item) -> builder.set(DataComponents.WEAPON, new Weapon(1, 1.5f)));
         });

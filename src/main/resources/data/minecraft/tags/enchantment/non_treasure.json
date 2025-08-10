@@ -30,6 +30,7 @@
     "minecraft:quick_charge",
     "minecraft:piercing",
     "minecraft:density",
-    "minecraft:breach"
+    "minecraft:breach",
+    "minecraft:wind_burst"
   ]
 }

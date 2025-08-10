@@ -1,0 +1,69 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "aaer:book_weak"
+        },
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "function": "aaer:enchant",
+              "rolls": {
+                "type": "minecraft:clamped",
+                "min_inclusive": 2,
+                "max_inclusive": 3,
+                "source": {
+                  "type": "minecraft:uniform",
+                  "min_inclusive": 1,
+                  "max_inclusive": 3
+                }
+              },
+              "levels": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 1,
+                "max_inclusive": 3
+              },
+              "options": [
+                {
+                  "weight": 1,
+                  "data": [
+                    "minecraft:luck_of_the_sea",
+                    "minecraft:lure"
+                  ]
+                },
+                {
+                  "weight": 2,
+                  "data": [
+                    "minecraft:channeling",
+                    "minecraft:riptide",
+                    "minecraft:impaling",
+                    "minecraft:loyalty"
+                  ]
+                }
+              ]
+            }
+          ],
+          "name": "minecraft:enchanted_book"
+        }
+      ]
+    }
+  ],
+  "functions": [
+    {
+      "function": "minecraft:set_components",
+      "components": {
+        "aaer:marker": {}
+      }
+    }
+  ],
+  "random_sequence": "aaer:addon/ocean_ruins"
+}

@@ -1,5 +1,5 @@
 {
-  "type": "minecraft:block",
+  "type": "minecraft:chest",
   "pools": [
     {
       "rolls": 1,
@@ -30,7 +30,11 @@
       "entries": [
         {
           "type": "minecraft:empty",
-          "weight": 2
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "aaer:book_weak"
         },
         {
           "type": "minecraft:item",

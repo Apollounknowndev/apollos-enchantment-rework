@@ -1,10 +1,10 @@
 {
   "anvil_cost": 2,
   "description": {
-    "translate": "enchantment.aaer.fire_guard"
+    "translate": "enchantment.aer.fire_guard"
   },
   "effects": {
-    "aaer:stored_icons": "aaer:chestplate",
+    "aer:stored_icons": "aer:chestplate",
     "minecraft:attributes": [
       {
         "amount": {
@@ -22,8 +22,8 @@
           "base": -0.3,
           "per_level_above_first": -0.2
         },
-        "attribute": "aaer:fire_opacity",
-        "id": "aaer:enchantment.fire_protection",
+        "attribute": "aer:fire_opacity",
+        "id": "aer:enchantment.fire_protection",
         "operation": "add_multiplied_base"
       }
     ],

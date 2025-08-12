@@ -4,7 +4,7 @@
     "translate": "enchantment.minecraft.density"
   },
   "effects": {
-    "aaer:stored_icons": "aaer:mace",
+    "aer:stored_icons": "aer:mace",
     "minecraft:smash_damage_per_fallen_block": [
       {
         "effect": {

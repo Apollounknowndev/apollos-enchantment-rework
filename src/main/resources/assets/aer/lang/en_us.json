@@ -1,0 +1,15 @@
+{
+  "aer.anvil_cost": "Cost: %s levels",
+
+  "advancements.aer.spear_fishing.title": "Spear Fishing",
+  "advancements.aer.spear_fishing.description": "Kill two fish with one Trident throw",
+
+  "attribute.aer.vertical_fluid_movement_speed": "Vertical Fluid Movement Speed",
+  "attribute.aer.fire_opacity": "Fire Opacity",
+
+  "enchantment.aer.bolt": "Bolt",
+  "enchantment.aer.exterminator": "Exterminator",
+  "enchantment.aer.fire_guard": "Fire Guard",
+  "enchantment.aer.projectile_plating": "Projectile Plating",
+  "enchantment.aer.reaper": "Reaper"
+}

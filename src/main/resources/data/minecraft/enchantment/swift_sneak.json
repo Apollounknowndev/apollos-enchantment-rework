@@ -4,7 +4,7 @@
     "translate": "enchantment.minecraft.swift_sneak"
   },
   "effects": {
-    "aaer:stored_icons": "aaer:leggings",
+    "aer:stored_icons": "aer:leggings",
     "minecraft:attributes": [
       {
         "amount": 0.5,
@@ -14,7 +14,7 @@
       }
     ]
   },
-  "exclusive_set": "#aaer:treasure",
+  "exclusive_set": "#aer:treasure",
   "max_cost": {
     "base": 75,
     "per_level_above_first": 25

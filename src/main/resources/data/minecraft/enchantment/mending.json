@@ -4,10 +4,10 @@
     "translate": "enchantment.minecraft.mending"
   },
   "effects": {
-    "aaer:stored_icons": "aaer:book",
+    "aer:stored_icons": "aer:book",
     "minecraft:repair_with_xp": []
   },
-  "exclusive_set": "#aaer:treasure",
+  "exclusive_set": "#aer:treasure",
   "max_cost": {
     "base": 75,
     "per_level_above_first": 25

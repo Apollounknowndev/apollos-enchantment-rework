@@ -4,11 +4,11 @@
     "translate": "enchantment.minecraft.knockback"
   },
   "effects": {
-    "aaer:stored_icons": [
-      "aaer:sword",
-      "aaer:axe",
-      "aaer:trident",
-      "aaer:mace"
+    "aer:stored_icons": [
+      "aer:sword",
+      "aer:axe",
+      "aer:trident",
+      "aer:mace"
     ],
     "minecraft:knockback": [
       {
@@ -35,6 +35,6 @@
   "slots": [
     "mainhand"
   ],
-  "supported_items": "#aaer:enchantable/melee_weapon",
+  "supported_items": "#aer:enchantable/melee_weapon",
   "weight": 5
 }

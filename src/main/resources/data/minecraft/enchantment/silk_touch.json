@@ -4,11 +4,11 @@
     "translate": "enchantment.minecraft.silk_touch"
   },
   "effects": {
-    "aaer:stored_icons": [
-      "aaer:pickaxe",
-      "aaer:axe",
-      "aaer:shovel",
-      "aaer:hoe"
+    "aer:stored_icons": [
+      "aer:pickaxe",
+      "aer:axe",
+      "aer:shovel",
+      "aer:hoe"
     ],
     "minecraft:block_experience": [
       {
@@ -19,7 +19,7 @@
       }
     ]
   },
-  "exclusive_set": "#aaer:treasure",
+  "exclusive_set": "#aer:treasure",
   "max_cost": {
     "base": 65,
     "per_level_above_first": 0

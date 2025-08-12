@@ -4,11 +4,11 @@
     "translate": "enchantment.minecraft.protection"
   },
   "effects": {
-    "aaer:stored_icons": [
-      "aaer:helmet",
-      "aaer:chestplate",
-      "aaer:leggings",
-      "aaer:boots"
+    "aer:stored_icons": [
+      "aer:helmet",
+      "aer:chestplate",
+      "aer:leggings",
+      "aer:boots"
     ],
     "minecraft:damage_protection": [
       {

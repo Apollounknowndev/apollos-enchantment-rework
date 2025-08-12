@@ -1,0 +1,76 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "function": "aer:enchant",
+              "rolls": {
+                "type": "minecraft:clamped",
+                "min_inclusive": 1,
+                "max_inclusive": 3,
+                "source": {
+                  "type": "minecraft:biased_to_bottom",
+                  "min_inclusive": 0,
+                  "max_inclusive": 4
+                }
+              },
+              "levels": {
+                "type": "minecraft:clamped",
+                "min_inclusive": 1,
+                "max_inclusive": 3,
+                "source": {
+                  "type": "minecraft:biased_to_bottom",
+                  "min_inclusive": 1,
+                  "max_inclusive": 4
+                }
+              },
+              "options": [
+                {
+                  "weight": 9,
+                  "data": "#aer:random_loot/generic_common"
+                },
+                {
+                  "weight": 1,
+                  "data": "#aer:random_loot/generic_rare"
+                }
+              ]
+            },
+            {
+              "function": "aer:enchant",
+              "rolls": {
+                "type": "minecraft:biased_to_bottom",
+                "min_inclusive": 1,
+                "max_inclusive": 2
+              },
+              "levels": 1,
+              "options": [
+                {
+                  "weight": 2,
+                  "data": "#aer:random_loot/treasure"
+                },
+                {
+                  "weight": 3,
+                  "data": "#aer:random_loot/curse"
+                }
+              ],
+              "conditions": [
+                {
+                  "condition": "minecraft:random_chance",
+                  "chance": 0.25
+                }
+              ]
+            }
+          ],
+          "name": "minecraft:enchanted_book"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "aer:book_weak"
+}

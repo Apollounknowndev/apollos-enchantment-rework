@@ -4,10 +4,10 @@
     "translate": "enchantment.minecraft.fire_aspect"
   },
   "effects": {
-    "aaer:stored_icons": [
-      "aaer:sword",
-      "aaer:axe",
-      "aaer:mace"
+    "aer:stored_icons": [
+      "aer:sword",
+      "aer:axe",
+      "aer:mace"
     ],
     "minecraft:post_attack": [
       {

@@ -4,12 +4,12 @@
     "translate": "enchantment.minecraft.efficiency"
   },
   "effects": {
-    "aaer:stored_icons": [
-      "aaer:pickaxe",
-      "aaer:axe",
-      "aaer:shovel",
-      "aaer:hoe",
-      "aaer:shears"
+    "aer:stored_icons": [
+      "aer:pickaxe",
+      "aer:axe",
+      "aer:shovel",
+      "aer:hoe",
+      "aer:shears"
     ],
     "minecraft:attributes": [
       {

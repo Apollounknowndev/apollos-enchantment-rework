@@ -4,7 +4,7 @@
     "translate": "enchantment.minecraft.quick_charge"
   },
   "effects": {
-    "aaer:stored_icons": "aaer:crossbow",
+    "aer:stored_icons": "aer:crossbow",
     "minecraft:crossbow_charge_time": {
       "type": "minecraft:add",
       "value": {

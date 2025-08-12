@@ -4,7 +4,7 @@
     "translate": "enchantment.minecraft.riptide"
   },
   "effects": {
-    "aaer:stored_icons": "aaer:trident",
+    "aer:stored_icons": "aer:trident",
     "minecraft:trident_sound": [
       "minecraft:item.trident.riptide_1",
       "minecraft:item.trident.riptide_2",

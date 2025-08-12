@@ -1,13 +1,13 @@
 {
   "anvil_cost": 2,
   "description": {
-    "translate": "enchantment.aaer.reaper"
+    "translate": "enchantment.aer.reaper"
   },
   "effects": {
-    "aaer:stored_icons": [
-      "aaer:sword",
-      "aaer:axe",
-      "aaer:mace"
+    "aer:stored_icons": [
+      "aer:sword",
+      "aer:axe",
+      "aer:mace"
     ],
     "minecraft:damage": [
       {

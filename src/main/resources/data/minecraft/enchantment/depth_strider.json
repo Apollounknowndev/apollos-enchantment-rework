@@ -4,7 +4,7 @@
     "translate": "enchantment.minecraft.depth_strider"
   },
   "effects": {
-    "aaer:stored_icons": "aaer:leggings",
+    "aer:stored_icons": "aer:leggings",
     "minecraft:attributes": [
       {
         "amount": 0.9,
@@ -14,13 +14,13 @@
       },
       {
         "amount": 0.75,
-        "attribute": "aaer:vertical_fluid_movement_speed",
+        "attribute": "aer:vertical_fluid_movement_speed",
         "id": "minecraft:enchantment.depth_strider",
         "operation": "add_multiplied_base"
       }
     ]
   },
-  "exclusive_set": "#aaer:treasure",
+  "exclusive_set": "#aer:treasure",
   "max_cost": {
     "base": 25,
     "per_level_above_first": 10

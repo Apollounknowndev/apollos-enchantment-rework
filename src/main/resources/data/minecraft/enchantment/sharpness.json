@@ -4,10 +4,10 @@
     "translate": "enchantment.minecraft.sharpness"
   },
   "effects": {
-    "aaer:stored_icons": [
-      "aaer:sword",
-      "aaer:axe",
-      "aaer:trident"
+    "aer:stored_icons": [
+      "aer:sword",
+      "aer:axe",
+      "aer:trident"
     ],
     "minecraft:damage": [
       {
@@ -34,6 +34,6 @@
   "slots": [
     "mainhand"
   ],
-  "supported_items": "#aaer:enchantable/sharpness",
+  "supported_items": "#aer:enchantable/sharpness",
   "weight": 10
 }

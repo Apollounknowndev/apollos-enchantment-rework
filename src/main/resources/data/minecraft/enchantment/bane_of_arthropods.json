@@ -1,19 +1,19 @@
 {
   "anvil_cost": 2,
   "description": {
-    "translate": "enchantment.aaer.exterminator"
+    "translate": "enchantment.aer.exterminator"
   },
   "effects": {
-    "aaer:stored_icons": [
-      "aaer:sword",
-      "aaer:axe",
-      "aaer:mace"
+    "aer:stored_icons": [
+      "aer:sword",
+      "aer:axe",
+      "aer:mace"
     ],
     "minecraft:post_attack": [
       {
         "affected": "victim",
         "effect": {
-          "type": "aaer:apply_to_nearby_entities",
+          "type": "aer:apply_to_nearby_entities",
           "effect": {
             "type": "minecraft:all_of",
             "effects": [
@@ -85,7 +85,7 @@
               }
             },
             {
-              "condition": "aaer:entity_health",
+              "condition": "aer:entity_health",
               "entity": "this",
               "health": 0.0
             },

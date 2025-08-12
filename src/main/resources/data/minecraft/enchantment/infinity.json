@@ -4,9 +4,9 @@
     "translate": "enchantment.minecraft.infinity"
   },
   "effects": {
-    "aaer:stored_icons": [
-      "aaer:bow",
-      "aaer:crossbow"
+    "aer:stored_icons": [
+      "aer:bow",
+      "aer:crossbow"
     ],
     "minecraft:ammo_use": [
       {
@@ -41,6 +41,6 @@
   "slots": [
     "mainhand"
   ],
-  "supported_items": "#aaer:enchantable/ranged_weapon",
+  "supported_items": "#aer:enchantable/ranged_weapon",
   "weight": 1
 }

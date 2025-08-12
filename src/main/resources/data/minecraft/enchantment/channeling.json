@@ -4,7 +4,7 @@
     "translate": "enchantment.minecraft.channeling"
   },
   "effects": {
-    "aaer:stored_icons": "aaer:trident",
+    "aer:stored_icons": "aer:trident",
     "minecraft:hit_block": [
       {
         "effect": {

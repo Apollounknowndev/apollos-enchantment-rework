@@ -4,11 +4,11 @@
     "translate": "enchantment.minecraft.breach"
   },
   "effects": {
-    "aaer:stored_icons": [
-      "aaer:axe",
-      "aaer:mace"
+    "aer:stored_icons": [
+      "aer:axe",
+      "aer:mace"
     ],
-    "aaer:blocking_disabled_seconds": [
+    "aer:blocking_disabled_seconds": [
       {
         "effect": {
           "type": "minecraft:add",
@@ -33,6 +33,6 @@
   "slots": [
     "mainhand"
   ],
-  "supported_items": "#aaer:enchantable/breach",
+  "supported_items": "#aer:enchantable/breach",
   "weight": 2
 }

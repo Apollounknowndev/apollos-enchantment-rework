@@ -1,7 +1,7 @@
 {
   "replace": true,
   "values": [
-    "#aaer:treasure",
+    "#aer:treasure",
     "#minecraft:non_treasure",
     "#minecraft:curse"
   ]

@@ -1,0 +1,91 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 2,
+      "entries": [
+        {
+          "type": "minecraft:tag",
+          "name": "minecraft:bundles",
+          "expand": true
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 30,
+          "functions": [
+            {
+              "function": "aer:enchant",
+              "rolls": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 1,
+                "max_inclusive": 5
+              },
+              "levels": {
+                "type": "minecraft:weighted_list",
+                "distribution": [
+                  {
+                    "weight": 1,
+                    "data": 1
+                  },
+                  {
+                    "weight": 3,
+                    "data": 2
+                  },
+                  {
+                    "weight": 3,
+                    "data": 3
+                  }
+                ]
+              },
+              "options": [
+                {
+                  "weight": 9,
+                  "data": "#aer:random_loot/generic_common"
+                },
+                {
+                  "weight": 1,
+                  "data": "#aer:random_loot/generic_rare"
+                }
+              ]
+            },
+            {
+              "function": "aer:enchant",
+              "rolls": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 1,
+                "max_inclusive": 2
+              },
+              "levels": 1,
+              "options": [
+                {
+                  "weight": 3,
+                  "data": "#aer:random_loot/treasure"
+                },
+                {
+                  "weight": 1,
+                  "data": "#aer:random_loot/curse"
+                }
+              ],
+              "conditions": [
+                {
+                  "condition": "minecraft:random_chance",
+                  "chance": 0.5
+                }
+              ]
+            }
+          ],
+          "name": "minecraft:enchanted_book"
+        }
+      ]
+    }
+  ],
+  "functions": [
+    {
+      "function": "minecraft:set_components",
+      "components": {
+        "aer:marker": {}
+      }
+    }
+  ],
+  "random_sequence": "aer:addon/woodland_mansion"
+}

@@ -4,7 +4,7 @@
     "translate": "enchantment.minecraft.soul_speed"
   },
   "effects": {
-    "aaer:stored_icons": "aaer:boots",
+    "aer:stored_icons": "aer:boots",
     "minecraft:location_changed": [
       {
         "effect": {
@@ -241,7 +241,7 @@
       }
     ]
   },
-  "exclusive_set": "#aaer:treasure",
+  "exclusive_set": "#aer:treasure",
   "max_cost": {
     "base": 25,
     "per_level_above_first": 10

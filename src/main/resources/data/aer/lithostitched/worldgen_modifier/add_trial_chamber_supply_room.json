@@ -1,0 +1,19 @@
+{
+  "type": "lithostitched:add_template_pool_elements",
+  "template_pools": "minecraft:trial_chambers/hallway",
+  "elements": [
+    {
+      "weight": 100,
+      "element": {
+        "element_type": "lithostitched:delegating",
+        "delegate": {
+          "element_type": "minecraft:single_pool_element",
+          "projection": "rigid",
+          "location": "aer:trial_chambers/supply_room",
+          "processors": "minecraft:trial_chambers_copper_bulb_degradation"
+        },
+        "max_count": 1
+      }
+    }
+  ]
+}

@@ -4,7 +4,7 @@
     "translate": "enchantment.minecraft.frost_walker"
   },
   "effects": {
-    "aaer:stored_icons": "aaer:boots",
+    "aer:stored_icons": "aer:boots",
     "minecraft:damage_immunity": [
       {
         "effect": {},
@@ -208,7 +208,7 @@
       }
     ]
   },
-  "exclusive_set": "#aaer:treasure",
+  "exclusive_set": "#aer:treasure",
   "max_cost": {
     "base": 25,
     "per_level_above_first": 10

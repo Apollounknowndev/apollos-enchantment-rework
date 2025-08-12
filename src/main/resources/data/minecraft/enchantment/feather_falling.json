@@ -4,7 +4,7 @@
     "translate": "enchantment.minecraft.feather_falling"
   },
   "effects": {
-    "aaer:stored_icons": "aaer:boots",
+    "aer:stored_icons": "aer:boots",
     "minecraft:damage_protection": [
       {
         "effect": {
@@ -32,7 +32,7 @@
         }
       }
     ],
-    "aaer:prevents_crop_trampling": {}
+    "aer:prevents_crop_trampling": {}
   },
   "max_cost": {
     "base": 11,

@@ -4,7 +4,7 @@
     "translate": "enchantment.minecraft.punch"
   },
   "effects": {
-    "aaer:stored_icons": "aaer:bow",
+    "aer:stored_icons": "aer:bow",
     "minecraft:knockback": [
       {
         "effect": {

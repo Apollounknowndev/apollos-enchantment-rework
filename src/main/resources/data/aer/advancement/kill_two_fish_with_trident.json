@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:adventure/throw_trident",
+  "criteria": {
+    "killed_two_fish": {
+      "trigger": "minecraft:killed_by_arrow",
+      "conditions": {
+        "fired_from_weapon": {
+          "items": "minecraft:trident"
+        },
+        "victims": [
+          {
+            "type": "#aer:fish"
+          },
+          {
+            "type": "#aer:fish"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.aer.spear_fishing.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "minecraft:tropical_fish"
+    },
+    "title": {
+      "translate": "advancements.aer.spear_fishing.title"
+    }
+  }
+}

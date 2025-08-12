@@ -17,7 +17,7 @@ repositories {
     maven("https://api.modrinth.com/maven")
 }
 
-group = "dev.worldgen.aaer"
+group = "dev.worldgen.aer"
 version = "0.1.0"
 
 cloche {
@@ -26,11 +26,11 @@ cloche {
     }
 
     metadata {
-        modId = "aaer"
-        name = "Apollo's Actual Enchantment Rebalance"
+        modId = "aer"
+        name = "Apollo's Enchantment Rebalance"
         description = "A thoughtful and thorough rebalance to the vanilla enchantments and their underlying systems."
         license = "MIT"
-        icon = "assets/aaer/icon.png"
+        icon = "assets/aer/icon.png"
 
         author("Apollo")
     }
@@ -39,7 +39,7 @@ cloche {
         fabric {
             loaderVersion = "0.17.0"
             minecraftVersion = "1.21.8"
-            mixins.from(file("src/main/aaer.mixins.json"))
+            mixins.from(file("src/main/aer.mixins.json"))
 
             dependencies {
                 fabricApi("0.131.0")
@@ -61,7 +61,7 @@ cloche {
                 }
 
                 entrypoint("main") {
-                    value = "dev.worldgen.aaer.AAER"
+                    value = "dev.worldgen.aer.AER"
                 }
             }
         }

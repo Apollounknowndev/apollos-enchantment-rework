@@ -4,7 +4,7 @@
     "translate": "enchantment.minecraft.thorns"
   },
   "effects": {
-    "aaer:stored_icons": "aaer:chestplate",
+    "aer:stored_icons": "aer:chestplate",
     "minecraft:post_attack": [
       {
         "affected": "attacker",

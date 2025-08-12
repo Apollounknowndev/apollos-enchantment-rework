@@ -4,7 +4,7 @@
     "translate": "enchantment.minecraft.loyalty"
   },
   "effects": {
-    "aaer:stored_icons": "aaer:trident",
+    "aer:stored_icons": "aer:trident",
     "minecraft:trident_return_acceleration": [
       {
         "effect": {

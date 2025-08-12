@@ -1,4 +1,4 @@
-package dev.worldgen.aaer.mixin.enchantment.anvil;
+package dev.worldgen.aaer.mixin.anvil;
 
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;

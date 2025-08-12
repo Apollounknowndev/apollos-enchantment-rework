@@ -2,35 +2,31 @@
   "minVersion": "0.8",
   "package": "dev.worldgen.aaer.mixin",
   "mixins": [
-    "armor.ArmorMaterialMixin",
     "armor.AbstractHorseMixin",
-    "armor.TurtleMixin",
-
-    "enchantment.anvil.AnvilMenuMixin",
-    "enchantment.book.ItemEnchantmentsAccessor",
-    "enchantment.book.ItemStackMixin",
-    "enchantment.book.MinecraftAccessor",
-    "enchantment.grindstone.GrindstoneMenuMixin",
-    "enchantment.removals.CreativeModeTabsMixin",
-    "enchantment.removals.HolderLookupMixin",
-
-    "enchantment.AbstractArrowMixin",
-    "enchantment.ApplyBonusCountMixin",
-    "enchantment.BonusLevelTableConditionMixin",
-    "enchantment.EnchantmentAccessor",
-    "enchantment.EnchantmentMixin",
-    "enchantment.FarmBlockMixin",
-    "enchantment.FrostedIceBlockMixin",
-    "enchantment.LivingEntityMixin",
-    "enchantment.PlayerMixin",
-    "enchantment.ProjectileMixin",
-    "enchantment.ServerExplosionMixin",
-    "enchantment.ThrownTridentMixin",
-    "enchantment.TridentItemMixin"
+    "anvil.AnvilMenuMixin",
+    "book.ItemEnchantmentsAccessor",
+    "book.ItemStackMixin",
+    "book.MinecraftAccessor",
+    "grindstone.GrindstoneMenuMixin",
+    "removals.CreativeModeTabsMixin",
+    "removals.HolderLookupMixin",
+    "AbstractArrowMixin",
+    "ApplyBonusCountMixin",
+    "BonusLevelTableConditionMixin",
+    "EnchantmentAccessor",
+    "EnchantmentMixin",
+    "FarmBlockMixin",
+    "FrostedIceBlockMixin",
+    "LivingEntityMixin",
+    "PlayerMixin",
+    "ProjectileMixin",
+    "ServerExplosionMixin",
+    "ThrownTridentMixin",
+    "TridentItemMixin"
   ],
   "client": [
-    "enchantment.anvil.AnvilScreenMixin",
-    "enchantment.book.ClientTooltipComponentMixin",
-    "enchantment.ScreenEffectRendererMixin"
+    "anvil.AnvilScreenMixin",
+    "book.ClientTooltipComponentMixin",
+    "ScreenEffectRendererMixin"
   ]
 }

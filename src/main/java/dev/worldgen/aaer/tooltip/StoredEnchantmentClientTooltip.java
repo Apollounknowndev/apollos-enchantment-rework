@@ -1,8 +1,8 @@
 package dev.worldgen.aaer.tooltip;
 
 import dev.worldgen.aaer.AAER;
-import dev.worldgen.aaer.mixin.enchantment.book.ItemEnchantmentsAccessor;
-import dev.worldgen.aaer.mixin.enchantment.book.MinecraftAccessor;
+import dev.worldgen.aaer.mixin.book.ItemEnchantmentsAccessor;
+import dev.worldgen.aaer.mixin.book.MinecraftAccessor;
 import dev.worldgen.aaer.registry.AAERComponents;
 import dev.worldgen.aaer.registry.AAERTags;
 import it.unimi.dsi.fastutil.objects.Object2IntMap;

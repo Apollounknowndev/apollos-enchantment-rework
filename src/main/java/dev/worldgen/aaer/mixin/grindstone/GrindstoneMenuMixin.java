@@ -1,4 +1,4 @@
-package dev.worldgen.aaer.mixin.enchantment.grindstone;
+package dev.worldgen.aaer.mixin.grindstone;
 
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;

@@ -1,5 +1,7 @@
-package dev.worldgen.aaer.mixin.enchantment.anvil;
+package dev.worldgen.aaer.mixin.anvil;
 
+import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
+import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import it.unimi.dsi.fastutil.objects.Object2IntMap;
 import net.fabricmc.fabric.api.item.v1.EnchantingContext;
 import net.fabricmc.fabric.api.item.v1.FabricItemStack;
@@ -8,6 +10,7 @@ import net.minecraft.core.component.DataComponents;
 import net.minecraft.network.chat.Component;
 import net.minecraft.tags.EnchantmentTags;
 import net.minecraft.util.StringUtil;
+import net.minecraft.world.Container;
 import net.minecraft.world.inventory.*;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
@@ -50,6 +53,7 @@ public abstract class AnvilMenuMixin extends ItemCombinerMenu {
 
         if (stackA.isEmpty() || !EnchantmentHelper.canStoreEnchantments(stackA)) {
             this.emptyOutput();
+            ci.cancel();
             return;
         }
 
@@ -66,6 +70,7 @@ public abstract class AnvilMenuMixin extends ItemCombinerMenu {
                 int outputCurrentDamage = Math.min(output.getDamageValue(), output.getMaxDamage() / 4);
                 if (outputCurrentDamage <= 0) {
                     this.emptyOutput();
+                    ci.cancel();
                     return;
                 }
 
@@ -79,6 +84,7 @@ public abstract class AnvilMenuMixin extends ItemCombinerMenu {
             } else {
                 if (!storedEnchantmentsToApply && (!output.is(stackB.getItem()) || !output.isDamageableItem())) {
                     this.emptyOutput();
+                    ci.cancel();
                     return;
                 }
 
@@ -129,6 +135,7 @@ public abstract class AnvilMenuMixin extends ItemCombinerMenu {
                     }
                     if (anyIncompatibilities) {
                         this.emptyOutput();
+                        ci.cancel();
                         return;
                     }
                 }
@@ -158,6 +165,7 @@ public abstract class AnvilMenuMixin extends ItemCombinerMenu {
 
         if (ItemStack.matches(stackA, output)) {
             this.emptyOutput();
+            ci.cancel();
             return;
         }
 
@@ -165,6 +173,20 @@ public abstract class AnvilMenuMixin extends ItemCombinerMenu {
         this.broadcastChanges();
 
         ci.cancel();
+    }
+
+    @WrapOperation(
+        method = "onTake",
+        at = @At(
+            value = "INVOKE",
+            target = "Lnet/minecraft/world/Container;setItem(ILnet/minecraft/world/item/ItemStack;)V",
+            ordinal = 2
+        )
+    )
+    private void fixDisappearingBooks(Container inputSlots, int index, ItemStack empty, Operation<Void> operation) {
+        ItemStack stack = inputSlots.getItem(index);
+        stack.shrink(1);
+        operation.call(inputSlots, index, stack);
     }
 
     @Unique

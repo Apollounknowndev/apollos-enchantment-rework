@@ -1,4 +1,4 @@
-package dev.worldgen.aaer.mixin.enchantment.removals;
+package dev.worldgen.aaer.mixin.removals;
 
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;

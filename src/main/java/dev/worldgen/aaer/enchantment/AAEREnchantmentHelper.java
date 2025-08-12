@@ -1,7 +1,6 @@
 package dev.worldgen.aaer.enchantment;
 
-import dev.worldgen.aaer.AAER;
-import dev.worldgen.aaer.mixin.enchantment.EnchantmentAccessor;
+import dev.worldgen.aaer.mixin.EnchantmentAccessor;
 import dev.worldgen.aaer.registry.AAERComponents;
 import it.unimi.dsi.fastutil.objects.Object2IntMap;
 import net.minecraft.core.Holder;
@@ -14,7 +13,6 @@ import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.enchantment.EnchantedItemInUse;
 import net.minecraft.world.item.enchantment.Enchantment;
-import net.minecraft.world.item.enchantment.EnchantmentHelper;
 import net.minecraft.world.item.enchantment.ItemEnchantments;
 import org.apache.commons.lang3.mutable.MutableFloat;
 

@@ -1,4 +1,4 @@
-package dev.worldgen.aaer.mixin.enchantment;
+package dev.worldgen.aaer.mixin;
 
 import dev.worldgen.aaer.registry.AAERComponents;
 import net.minecraft.core.BlockPos;

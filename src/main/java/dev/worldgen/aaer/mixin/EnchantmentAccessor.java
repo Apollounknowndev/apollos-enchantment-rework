@@ -1,4 +1,4 @@
-package dev.worldgen.aaer.mixin.enchantment;
+package dev.worldgen.aaer.mixin;
 
 import net.minecraft.core.component.DataComponentType;
 import net.minecraft.server.level.ServerLevel;

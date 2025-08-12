@@ -1,11 +1,10 @@
-package dev.worldgen.aaer.mixin.enchantment;
+package dev.worldgen.aaer.mixin;
 
 import com.llamalad7.mixinextras.injector.ModifyReturnValue;
 import dev.worldgen.aaer.registry.AAERTags;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.Holder;
 import net.minecraft.network.chat.*;
-import net.minecraft.tags.EnchantmentTags;
 import net.minecraft.world.item.enchantment.Enchantment;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;

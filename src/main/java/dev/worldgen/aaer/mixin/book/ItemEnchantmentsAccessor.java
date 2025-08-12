@@ -1,4 +1,4 @@
-package dev.worldgen.aaer.mixin.enchantment.book;
+package dev.worldgen.aaer.mixin.book;
 
 import it.unimi.dsi.fastutil.objects.Object2IntOpenHashMap;
 import net.minecraft.core.Holder;

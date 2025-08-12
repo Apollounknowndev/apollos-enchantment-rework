@@ -1,4 +1,4 @@
-package dev.worldgen.aaer.mixin.enchantment.book;
+package dev.worldgen.aaer.mixin.book;
 
 import net.minecraft.client.Minecraft;
 import org.spongepowered.asm.mixin.Mixin;

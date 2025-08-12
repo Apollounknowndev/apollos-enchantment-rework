@@ -1,4 +1,4 @@
-package dev.worldgen.aaer.mixin.enchantment.book;
+package dev.worldgen.aaer.mixin.book;
 
 import dev.worldgen.aaer.tooltip.StoredEnchantmentClientTooltip;
 import dev.worldgen.aaer.tooltip.StoredEnchantmentTooltip;

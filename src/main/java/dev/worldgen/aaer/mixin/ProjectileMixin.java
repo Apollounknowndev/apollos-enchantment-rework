@@ -1,4 +1,4 @@
-package dev.worldgen.aaer.mixin.enchantment;
+package dev.worldgen.aaer.mixin;
 
 import com.llamalad7.mixinextras.sugar.Local;
 import com.llamalad7.mixinextras.sugar.ref.LocalFloatRef;

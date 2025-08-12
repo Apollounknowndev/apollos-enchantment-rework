@@ -1,4 +1,4 @@
-package dev.worldgen.aaer.mixin.enchantment;
+package dev.worldgen.aaer.mixin;
 
 import net.minecraft.world.level.block.FrostedIceBlock;
 import org.spongepowered.asm.mixin.Mixin;

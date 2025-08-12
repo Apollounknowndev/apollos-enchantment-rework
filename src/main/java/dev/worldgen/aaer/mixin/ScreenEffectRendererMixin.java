@@ -1,4 +1,4 @@
-package dev.worldgen.aaer.mixin.enchantment;
+package dev.worldgen.aaer.mixin;
 
 import dev.worldgen.aaer.registry.AAERAttributes;
 import net.minecraft.client.Minecraft;

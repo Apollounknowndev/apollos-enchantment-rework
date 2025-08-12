@@ -1,7 +1,6 @@
 plugins {
     kotlin("jvm") version "2.1.0"
     id("earth.terrarium.cloche") version "0.11.6"
-    id("me.modmuss50.mod-publish-plugin") version "0.8.4"
 }
 
 repositories {
@@ -28,8 +27,8 @@ cloche {
 
     metadata {
         modId = "aaer"
-        name = "Armor & Enchantment Rebalance"
-        description = "A rebalance to the vanilla armor and enchantment systems."
+        name = "Apollo's Actual Enchantment Rebalance"
+        description = "A thoughtful and thorough rebalance to the vanilla enchantments and their underlying systems."
         license = "MIT"
         icon = "assets/aaer/icon.png"
 
@@ -38,14 +37,12 @@ cloche {
 
     singleTarget {
         fabric {
-            loaderVersion = "0.16.14"
+            loaderVersion = "0.17.0"
             minecraftVersion = "1.21.8"
             mixins.from(file("src/main/aaer.mixins.json"))
 
             dependencies {
                 fabricApi("0.131.0")
-                annotationProcessor("io.github.llamalad7:mixinextras-common:0.5.0-rc.1")
-                compileOnly("io.github.llamalad7:mixinextras-fabric:0.5.0-rc.1")
                 modRuntimeOnly("maven.modrinth:lithostitched:1.4.10-fabric-1.21.6")
             }
 
